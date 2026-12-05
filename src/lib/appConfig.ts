@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "88",
+  APP_SLUG: "fastwater",
+  APP_NAME: "Fasting & Hydration Timer",
+  APP_SHORT_NAME: "FastWater",
+  APP_TAGLINE: "Offline 16:8 / 18:6 / 20:4 intermittent fasting wheel and one-tap daily water intake tracker.",
+  CATEGORY: "utilities",
+  DEFAULT_THEME: "editorial-warm" as Theme,
 };
